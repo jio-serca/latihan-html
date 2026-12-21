@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML form</title>
+</head>
+<body>
+    <table border="0" cellsoacing="0" cellpadding=5>
+        <tr>
+            <td><label for="username">username :</label></td>
+            <td><input type="text" id="username"></td>
+        </tr>
+        <tr>
+            <td><label for="password">password :</label></td>
+            <td><input type="password" id="password"></td>
+        </tr>
+        <tr>
+            <td rowspan="1"><input type="radio" id="pria" name="jeniskelamin"><label for="pria">pria</label></td>
+            <td rowspan="1"><input type="radio" id="wanita" name="jeniskelamin"><label for="wanita">wanita</label></td>
+        </tr>
+        <tr>
+            <td><input type="checkbox" id="menyanyi"><label for="menyanyi">menyanyi</label></td>
+            <td><input type="checkbox" id="olahraga"><label for="olahraga">olahraga</label></td>
+            <td><input type="checkbox" id="coding"><label for="coding">coding</label></td>
+        </tr>
+        <tr>
+            <td>textarea :</td>
+            <td><textarea></textarea></td>
+        </tr>
+        <tr>
+            <td>combo box :</td>
+            <td><select>
+                <option>bandung</option>
+                <option>yogyakarta</option>
+                <option>jakarta</option>
+            </select></td>
+        </tr>
+        <tr>
+            <td><button type="submit">Kirim</button></td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <form>
+        <label for="username">username :</label>  
+        <input type="text" id="username">
+            <br>
+        <label for="password">password :</label>
+        <input type="password" id="password">
+            <br>
+        <input type="radio" id="pria" name="jeniskelamin"><label for="pria">pria</label>
+        <input type="radio" id="wanita" name="jeniskelamin"><label for="wanita">wanita</label>
+            <br>
+        <input type="checkbox" id="menyanyi"><label for="menyanyi">menyanyi</label>
+        <input type="checkbox" id="olahraga"><label for="olahraga">olahraga</label>
+        <input type="checkbox" id="coding"><label for="coding">coding</label>
+            <br>
+        <textarea></textarea>
+            <br>
+        <select>
+            <option>bandung</option>
+            <option>yogyakarta</option>
+            <option>jakarta</option>
+        </select>
+            <br>
+        <button type="submit">Kirim</button>
+            <br>
+    </form>
+</body>
+</html>
